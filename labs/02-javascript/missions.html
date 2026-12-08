@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Remy · Missions</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a href="index.html">✦ REMY</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Sanctuary</a><a href="missions.html">Missions</a
+        ><a href="stats.html">Statistics</a><a href="profile.html">Profile</a>
+      </nav>
+    </header>
+    <main id="main">
+      <h1>Make space for progress.</h1>
+      <section class="card">
+        <h2>New mission</h2>
+        <form>
+          <label
+            >Mission title<input name="title" required maxlength="100" /></label
+          ><label
+            >Category<select name="category">
+              <option>Mind</option>
+              <option>Body</option>
+              <option>Life</option>
+            </select></label
+          ><label
+            >Your motivation<textarea
+              name="notes"
+              maxlength="500"
+            ></textarea></label
+          ><label>Target date<input type="date" name="due" required /></label
+          ><button>Add mission</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      REMY · A little progress, every day. Unofficial fan project.
+    </footer>
+    <section class="card">
+      <h2>Mission board</h2>
+      <p id="feedback" role="status"></p>
+      <ul id="missions"></ul>
+    </section>
+    <script src="missions.js" defer></script>
+  </body>
+</html>

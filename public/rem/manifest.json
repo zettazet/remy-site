@@ -1,0 +1,146 @@
+{
+  "model": "/rem/rem.glb",
+  "animations": {
+    "idle": "models/heroes_wip/familiar/clips/out_of_combat_stand_idle",
+    "sad": "models/heroes_wip/familiar/clips/sleep_idle",
+    "angryStart": "models/heroes_wip/familiar/clips/ability_hit_the_sack_charge",
+    "angry": "models/heroes_wip/familiar/clips/ability_hit_the_sack_toss",
+    "sleepStart": "models/heroes_wip/familiar/clips/ability_tag_along_start",
+    "sleep": "ability_tag_along",
+    "ambient": ["models/heroes_wip/familiar/clips/pillow_toss_stand_idle"],
+    "completeStart": "models/heroes_wip/familiar/clips/weapon_stand_idle_long",
+    "completeStartFraction": 0.2,
+    "complete": "models/heroes_wip/familiar/clips/reload_idle",
+    "interaction": "models/heroes_wip/familiar/clips/ability_stand_idle",
+    "ambientIntervalMs": [15000, 25000]
+  },
+  "sleepEyeMorphTargets": ["5", "7"],
+  "sleepAfterMs": 180000,
+  "audio": {
+    "catalog": {
+      "familiar_use_power4_05": {
+        "src": "/rem/audio/familiar_use_power4_05.mp3",
+        "text": "Naps are fun.",
+        "captionSource": "game-caption",
+        "durationMs": 1829
+      },
+      "familiar_unselect_09": {
+        "src": "/rem/audio/familiar_unselect_09.mp3",
+        "text": "I think I’ll sleep more.",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2638
+      },
+      "familiar_match_start_familiar_atlas_convo03_01": {
+        "src": "/rem/audio/familiar_match_start_familiar_atlas_convo03_01.mp3",
+        "text": "What do you dream about?",
+        "captionSource": "game-caption",
+        "durationMs": 3135
+      },
+      "familiar_match_start_familiar_atlas_convo03_03": {
+        "src": "/rem/audio/familiar_match_start_familiar_atlas_convo03_03.mp3",
+        "text": "Oh, that’s stupid. Have better dreams.",
+        "captionSource": "game-caption-and-local-asr",
+        "durationMs": 3840
+      },
+      "familiar_use_power3_10": {
+        "src": "/rem/audio/familiar_use_power3_10.mp3",
+        "text": "I know you’ll help me.",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2168
+      },
+      "familiar_use_power2_05": {
+        "src": "/rem/audio/familiar_use_power2_05.mp3",
+        "text": "I hug you.",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2064
+      },
+      "familiar_use_power2_04": {
+        "src": "/rem/audio/familiar_use_power2_04.mp3",
+        "text": "We’re buddies!",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2038
+      },
+      "familiar_use_power1_10": {
+        "src": "/rem/audio/familiar_use_power1_10.mp3",
+        "text": "You’re not nice!",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2220
+      },
+      "familiar_use_power1_09": {
+        "src": "/rem/audio/familiar_use_power1_09.mp3",
+        "text": "Get out of here!",
+        "captionSource": "user-confirmed",
+        "durationMs": 1829
+      },
+      "familiar_use_power1_08": {
+        "src": "/rem/audio/familiar_use_power1_08.mp3",
+        "text": "Don’t be a jerk!",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 1959
+      },
+      "familiar_select_08": {
+        "src": "/rem/audio/familiar_select_08.mp3",
+        "text": "I'm gonna help! Then: I'm gonna sleep. Then I'll help some more! Maybe. Unless I wanna sleep again...",
+        "captionSource": "user-confirmed",
+        "durationMs": 8986
+      },
+      "familiar_use_power4_06": {
+        "src": "/rem/audio/familiar_use_power4_06.mp3",
+        "text": "Everybody sleep.",
+        "captionSource": "local-asr-agreement",
+        "durationMs": 2429
+      },
+      "familiar_congrats_03": {
+        "src": "/rem/audio/familiar_congrats_03.mp3",
+        "text": "Nice!",
+        "captionSource": "game-caption",
+        "durationMs": 1593
+      },
+      "familiar_desperation_power4_02": {
+        "src": "/rem/audio/familiar_desperation_power4_02.mp3",
+        "text": null,
+        "captionSource": "nonverbal-local-asr-agreement",
+        "durationMs": 2351
+      },
+      "familiar_match_start_ratking_familiar_convo01_03": {
+        "src": "/rem/audio/familiar_match_start_ratking_familiar_convo01_03.mp3",
+        "text": "I WANNA PLAY WITH RABIES RONNIE!",
+        "captionSource": "game-caption",
+        "durationMs": 4101
+      }
+    },
+    "events": {
+      "occasional": [
+        "familiar_use_power4_05",
+        "familiar_unselect_09",
+        {
+          "sequence": [
+            {
+              "clip": "familiar_match_start_familiar_atlas_convo03_01",
+              "atMs": 0
+            },
+            {
+              "clip": "familiar_match_start_familiar_atlas_convo03_03",
+              "atMs": 6000
+            }
+          ]
+        }
+      ],
+      "missionAdded": {
+        "Mind": "familiar_select_08",
+        "Body": "familiar_congrats_03",
+        "Life": "familiar_use_power3_10"
+      },
+      "complete": ["familiar_use_power2_05", "familiar_use_power2_04"],
+      "sleep": ["familiar_use_power4_06", "familiar_desperation_power4_02"],
+      "angry": [
+        "familiar_use_power1_10",
+        "familiar_use_power1_09",
+        "familiar_use_power1_08"
+      ],
+      "level10": ["familiar_match_start_ratking_familiar_convo01_03"]
+    },
+    "occasionalIntervalMs": [25000, 40000]
+  },
+  "volume": 0.6
+}

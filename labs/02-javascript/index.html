@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Remy · Index</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a href="index.html">✦ REMY</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Sanctuary</a><a href="missions.html">Missions</a
+        ><a href="stats.html">Statistics</a><a href="profile.html">Profile</a>
+      </nav>
+    </header>
+    <main id="main">
+      <h1>Small steps. A happier companion.</h1>
+      <p>
+        Your goals give your companion a little more life. Make today count.
+      </p>
+      <div class="grid">
+        <aside class="card">
+          <h2>Your journey</h2>
+          <p>Level 1 · Dreamer</p>
+          <ol>
+            <li>Choose your mission</li>
+            <li>Take a small step</li>
+            <li>Help your companion grow</li>
+          </ol>
+        </aside>
+        <section class="card" id="sanctuary" aria-label="Companion sanctuary">
+          <h2>A little room to grow</h2>
+          <img
+            class="avatar"
+            src="assets/companion.svg"
+            alt="Original companion placeholder, awaiting Rem model"
+          /><img
+            class="spark one"
+            width="30"
+            src="assets/leaf.svg"
+            alt="Leaf"
+          /><img
+            class="spark two"
+            width="30"
+            src="assets/moon.svg"
+            alt="Moon"
+          /><img
+            class="spark three"
+            width="30"
+            src="assets/star.svg"
+            alt="Star"
+          />
+          <p>Rem model coming later</p>
+        </section>
+        <aside class="card">
+          <h2>Today’s missions</h2>
+          <ul>
+            <li>Read for 20 minutes</li>
+            <li>Take a mindful walk</li>
+          </ul>
+          <a class="button" href="missions.html">Add a mission</a>
+          <h2>Explore</h2>
+          <img
+            width="150"
+            height="150"
+            src="assets/map.svg"
+            usemap="#journey"
+            alt="Journey shortcuts: left for missions, right for statistics"
+          /><map name="journey"
+            ><area
+              shape="rect"
+              coords="0,0,75,150"
+              href="missions.html"
+              alt="Missions" /><area
+              shape="rect"
+              coords="75,0,150,150"
+              href="stats.html"
+              alt="Statistics"
+          /></map>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      REMY · A little progress, every day. Unofficial fan project.
+    </footer>
+  </body>
+</html>
